@@ -1,3 +1,4 @@
+#v8
 import lzma,base64
 exec(lzma.decompress(base64.b85decode(
 '{Wp48S^xk9=GL@E0stWa8~^|S5YJf5;2miT@Ld2S6+@vLKPKr>q-?A@3&mCbxlN<wTkKZ=ef^8^{)Y*flm>9rn{6O=(>+LfZMKZsCat17{cHE$'
